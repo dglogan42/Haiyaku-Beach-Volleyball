@@ -1,0 +1,39 @@
+# Gradle
+.gradle/
+build/
+**/build/
+captures/
+
+# Local SDK path — never commit
+local.properties
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Signing secrets
+keystore/*.jks
+keystore/*.keystore
+*.jks
+
+# Built packages (rebuild with Gradle)
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Packed WebView copy of the HTML5 game
+app/src/main/assets/www/
+
+# Native / misc
+*.log
+.cxx/
+.externalNativeBuild/
