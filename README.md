@@ -28,7 +28,7 @@ You can also open `index.html` directly. A local server is nicer if the browser 
 Sideload the signed release (Android 8.0+). Hold the phone **landscape**.
 
 ```bash
-adb install -r android/app/build/outputs/apk/release/app-release.apk
+adb install -r HAIYAKU-v1.0.0-release.apk
 ```
 
 The Android project lives in [`android/`](android/).

@@ -32,6 +32,8 @@ tmp/
 *.apk
 *.aab
 *.ap_
+# Keep the signed release APK in the repo
+!HAIYAKU-*.apk
 
 # Android local SDK path if created at repo root
 local.properties
